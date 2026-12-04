@@ -6,13 +6,16 @@ description: Make a short video (a film, reel or explainer) in one of frameAI's 
 # frameAI
 
 frameAI is a library of video styles from fps.video. Each video is built in code (HTML, canvas, three.js, with Python audio tools)
-and rendered in your own workspace. It needs the user's fps.video subscription; the frameAI connector checks it every time.
+and rendered in your own sandbox: in a Claude chat (web, desktop app or phone) that's the sandbox in the cloud where you run code,
+never the user's computer, so don't use tools that reach their computer or ask them to add a folder. It needs the user's fps.video
+subscription; the frameAI connector checks it every time.
 
 ## Making a video
 
 1. Call `frameai_setup` (a tool of the frameAI connector) and follow what it returns. On an active plan it gives you a command that
-   downloads the library into your workspace; the library's own `plugin/skills/frameai/SKILL.md` then has the steps for making the
-   film, including notes for a cloud workspace.
+   downloads the library into your sandbox; the library's own `plugin/skills/frameai/SKILL.md` then has the steps for making the
+   film, including notes for a cloud workspace. (If the user pasted their fps.video prompt instead, its
+   `https://fps.video/frameai/chat/…` address gives the same steps: open it with your web fetch tool.)
 2. Ask the user what the video is about, how long it should be and which style they'd like, and give them the finished video as a file.
 
 The download command holds a read-only link that works for an hour. If git refuses it later (to update, or in a new chat), call
@@ -43,7 +46,8 @@ fix, in words close to the ones below, and wait for them before going on. Don't 
    `frameai_setup` again and retry once. If it fails again, call `frameai_check` with the error and tell the user it's on fps.video's
    side (the words in check 4).
 8. **The tools are ready.** In the frameai folder, run `sh plugin/skills/frameai/scripts/setup.sh doctor` and follow its `FIX:` lines
-   one at a time. The library's SKILL.md covers a cloud workspace: a browser for rendering, ffmpeg, software rendering.
+   one at a time. Most are fixed by `sh plugin/skills/frameai/scripts/setup.sh deps`: where the browser or ffmpeg can't be downloaded
+   the usual way, it installs frameAI's own from npm and PyPI.
 
 `frameai_check` runs checks 2 to 4 on fps.video's side and lists 5 to 8 for you. Call it whenever you're unsure where the problem is,
 and once more at the end with what you saw in its `workspace` field, so fps.video's support can see it if the user contacts them.
