@@ -16,7 +16,9 @@ subscription; the frameAI connector checks it every time.
    downloads the library into your sandbox; the library's own `plugin/skills/frameai/SKILL.md` then has the steps for making the
    film, including notes for a cloud workspace. (If the user pasted their fps.video prompt instead, its
    `https://fps.video/frameai/chat/…` address gives the same steps: open it with your web fetch tool.)
-2. Ask the user what the video is about, how long it should be and which style they'd like, and give them the finished video as a file.
+2. Before you make anything, ask the user what the library's SKILL.md says to ask (the story, length and format, language, style,
+   voice, music, their own material, the ending), in one short list, and wait for their answers. Then show them the plan and the
+   script, render only once they say go, and give them the finished video as a file. Don't fill a gap with a choice they haven't seen.
 
 The download command holds a read-only link that works for an hour. If git refuses it later (to update, or in a new chat), call
 `frameai_setup` again for a fresh one. Never show that link to the user or save it anywhere else.
