@@ -1,0 +1,21 @@
+{
+  "name": "fps-video",
+  "owner": { "name": "fps.video", "url": "https://fps.video" },
+  "metadata": {
+    "description": "frameAI by fps.video: short videos in code-rendered styles, made by Claude.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "frameai",
+      "source": "./",
+      "description": "Make short videos in frameAI's code-rendered styles, right in Claude. For fps.video subscribers: connect and sign in with your fps.video account.",
+      "version": "1.0.0",
+      "author": { "name": "fps.video", "url": "https://fps.video" },
+      "homepage": "https://fps.video/frameai",
+      "repository": "https://github.com/aspirence/frameai-plugin",
+      "license": "MIT",
+      "keywords": ["video", "film", "explainer", "animation", "frameai"]
+    }
+  ]
+}
