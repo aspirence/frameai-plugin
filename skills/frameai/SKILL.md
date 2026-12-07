@@ -17,8 +17,9 @@ subscription; the frameAI connector checks it every time.
    film, including notes for a cloud workspace. (If the user pasted their fps.video prompt instead, its
    `https://fps.video/frameai/chat/…` address gives the same steps: open it with your web fetch tool.)
 2. Before you make anything, ask the user what the library's SKILL.md says to ask (the story, length and format, language, style,
-   voice, music, their own material, the ending), in one short list, and wait for their answers. Then show them the plan and the
-   script, render only once they say go, and give them the finished video as a file. Don't fill a gap with a choice they haven't seen.
+   voice, music, their own material, the ending), the way it says: as options they can click or tap. Wait for their answers, then show
+   them the plan and the script, render only once they say go, and give them the finished video as a file. Don't fill a gap with a
+   choice they haven't seen.
 
 The download command holds a read-only link that works for an hour. If git refuses it later (to update, or in a new chat), call
 `frameai_setup` again for a fresh one. Never show that link to the user or save it anywhere else.
